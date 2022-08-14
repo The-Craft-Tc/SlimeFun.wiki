@@ -7,7 +7,7 @@ Eles consistem no:
 Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
 Elas são ferramentas de diamante sem encantamento e podem ser encantadas como qualquer outra ferramenta.
 ** Veja Também
-+ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Soulbound Weapons]]
-+ Soulbound Armor
-+ Soulbound Backpack
-+ Soulbound Rune
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Armas Da Alma]]
++ Armaduras Da Alma
++ Mochilas Da Alma
++ Runas Da Alma
