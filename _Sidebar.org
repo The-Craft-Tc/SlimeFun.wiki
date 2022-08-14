@@ -5,7 +5,7 @@
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][Armas]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Items]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Maquinas-B%C3%A1sicas][Máquinas Básicas]]
-+ [[https:_/github.com/The-Craft-Tc/SlimeFun/wiki/Ferramentas][Ferramentas]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ferramentas][Ferramentas]]
 + Recursos
 + ExtraGear
 + Comidas
