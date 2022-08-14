@@ -6,5 +6,6 @@ A Categoria Armas contém vários itens básicos que podem ser usados como armas
 + Blade of Vampires
 + Seismic Axe
 + Soulbound Sword
-+ 
-+
++ Soulbound Bow
++ Explosive Bow
++ Icy Bow
