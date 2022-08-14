@@ -5,3 +5,4 @@
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][Armas]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Items]]
 + Máquinas Básicas
++ Ferramentas
