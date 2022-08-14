@@ -1,5 +1,4 @@
 ** Introdução
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Introdu%C3%A7%C3%A3o-SF][Introdução SF]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Come%C3%A7ando][Começando]]
-
 ** Categorias
