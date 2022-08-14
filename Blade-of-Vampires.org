@@ -1,0 +1,8 @@
+A Lâmina dos Vampiros é uma arma adicionada em Slimefun.
+É uma espada de ouro que é encantada com:
+|Fire Aspect|II|
+|Sharpness|II|
+|Unbreaking|IV|
+Ele também possui: 
+|Life Steal|I|
+Que lhe dá 45% de chance de recuperar 2 Corações da sua vida a cada vez que você atacar algo com ele.
