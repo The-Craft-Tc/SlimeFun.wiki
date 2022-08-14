@@ -1,6 +1,6 @@
 A categoria Itens contém vários itens que têm seu próprio uso exclusivo.
 ** Lista
-+ Portable Crafter
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mesa-de-Crafting-Port%C3%A1til][Portable Crafter]]
 + Portable Dustbin
 + Rag
 + Bandage
