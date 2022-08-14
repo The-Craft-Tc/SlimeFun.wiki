@@ -1,0 +1,3 @@
+O machado sísmico é uma arma adicionada em Slimefun.
+
+É um Machado de Ferro com uma habilidade especial: quando usado (clique com o botão direito), ele lança visualmente até 10x1 blocos no ar na direção que o jogador está olhando e empurra qualquer entidade em seu caminho a 4 quarteirões de distância. No entanto, isso consome 4 pontos de durabilidade, portanto, usar essa habilidade pode esgotar o item muito rapidamente.
