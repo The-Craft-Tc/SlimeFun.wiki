@@ -10,4 +10,4 @@ Elas são ferramentas de diamante sem encantamento e podem ser encantadas como q
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Armas Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Armor][Armaduras Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Backpack][Mochilas Da Alma]]
-+ Runas Da Alma
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Rune][Runas Da Alma]]
