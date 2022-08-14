@@ -1,0 +1,17 @@
+A categoria Itens contém vários itens que têm seu próprio uso exclusivo.
+** Lista
++ Portable Crafter
++ Portable Dustbin
++ Rag
++ Bandage
++ Splint
++ Vitamins
++ Medicine
++ Small Backpack
++ Backpack
++ Large Backpack
++ Woven Backpack
++ Gilded Backpack
++ Radiant Backpack
++ Cooler
++ Tape Measure
