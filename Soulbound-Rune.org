@@ -1,0 +1,8 @@
+A Soulbound Rune é um item mágico em Slimefun.
+A runa impede que o item em que é usado seja descartado após a morte, de forma semelhante à armadura , ferramentas e armas Soulbound .
+** Conseguindo
+Soulbound Runes podem ser criados realizando o ritual apropriado em um Ancient Altar .
+** Uso
+Você pode vincular um item à sua alma soltando-o e, em seguida, soltando uma Soulbound Rune ao lado dele.
+Isso impedirá que o item vinculado seja descartado quando você morrer. Isso consome a runa, então certifique-se de usá-la no item certo.
+Você pode dizer que um item é Soulbound quando tem o lore "Soulbound" em seu nome.
