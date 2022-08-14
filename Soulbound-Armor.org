@@ -10,4 +10,4 @@ Eles são peças de armadura de diamante sem encantamento e podem ser encantadas
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Armas Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Tools][Ferramentas Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Backpack][Mochila De Alma]]
-+ Runa Da Alma
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Rune][Runa Da Alma]]
