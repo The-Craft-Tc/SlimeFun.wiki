@@ -15,3 +15,5 @@ Cada item que você pode obter com um Gold Pan tem uma probabilidade diferente d
 ** Automatizando sua bandeja de ouro
 Se você se cansar de clicar com o botão direito do mouse em cascalho, confira a [Automated Panning Machine] .
 Se você tem eletricidade, também pode se interessar pela [Electric Gold Pan] .
+** Veja Também 
++ Nether Gold Pan
