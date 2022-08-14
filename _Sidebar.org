@@ -18,3 +18,4 @@
 + Utensílios Mágicos
 + Utensílios Técnicos 
 + Ender Talismãs
++ LiteXpansion
