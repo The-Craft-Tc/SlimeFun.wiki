@@ -2,11 +2,11 @@ A categoria Itens contém vários itens que têm seu próprio uso exclusivo.
 ** Lista
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mesa-de-Crafting-Port%C3%A1til][Portable Crafter]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Lixeira-Port%C3%A1til][Portable Dustbin]]
-+ Rag
-+ Bandage
-+ Splint
-+ Vitamins
-+ Medicine
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Suprimentos-M%C3%A9dicos][Rag]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Suprimentos-M%C3%A9dicos][Bandage]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Suprimentos-M%C3%A9dicos][Splint]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Suprimentos-M%C3%A9dicos][Vitamins]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Suprimentos-M%C3%A9dicos][Medicine]]
 + Small Backpack
 + Backpack
 + Large Backpack
