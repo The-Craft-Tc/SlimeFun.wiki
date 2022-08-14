@@ -1,0 +1,13 @@
+Soulbound Armor é um conjunto de Magical Armor adicionado em Slimefun.
+Ele consiste no:
+|Soulbound Helmet|
+|Soulbound Chestplate|
+|Soulbound Legging|
+|Soulbound Boots|
+Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
+Eles são peças de armadura de diamante sem encantamento e podem ser encantadas como qualquer outra peça de armadura.
+** Veja Também 
++ Armas Da Alma
++ Ferramentas Da Alma
++ Mochila De Alma
++ Runa Da Alma
