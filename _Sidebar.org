@@ -3,3 +3,4 @@
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Come%C3%A7ando][Começando]]
 ** Categorias
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][Armas]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Items]]
