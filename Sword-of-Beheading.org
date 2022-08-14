@@ -1,0 +1,10 @@
+A Espada da Decapitação é uma [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][arma]] adicionada no Slimefun.
+É uma Espada de Ferro encantada com Decapitação II, que tem a chance de derrubar a cabeça de um Jogador ou Mob ao matá-los.
+** Chance De Queda
+|Tipo De Entidade|Chance de queda|
+|Jogador|70%|
+|Creeper|40%|
+|Esqueleto|40%|
+|Zumbi|40%|
+|Whiter Skeleton|25%|
+
