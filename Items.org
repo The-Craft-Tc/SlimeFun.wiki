@@ -13,5 +13,5 @@ A categoria Itens contém vários itens que têm seu próprio uso exclusivo.
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mochilas][Woven Backpack]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mochilas][Gilded Backpack]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mochilas][Radiant Backpack]]
-+ Cooler
-+ Tape Measure
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Resfriador][Cooler]]
++ [[][Tape Measure]]
