@@ -1,0 +1,7 @@
+Se você acabou de começar a usar o Slimefun, pode parecer esmagador ou muito complicado. Você pode não saber por onde começar. Se isso soa familiar, então você veio ao lugar certo!
+
+** Guia SlimeFun
+O primeiro item que você precisará em sua jornada é o Guia Slimefun. Digite =/sf guide= no chat para obtê-lo e clique com o botão direito do mouse no livro para abri-lo. Agora você será presenteado com todas as categorias que o Slimefun pode oferecer. Em cada Categoria você encontrará Itens que Slimefun (ou Addons) adicionaram. Você pode clicar em qualquer item para ver sua receita. Reserve um momento para navegar pelo guia.
+
+** Pesquisando
+Você notará que muitos itens do Slimefun podem ser bloqueados. Isso significa que você terá que pesquisar o item primeiro. Para pesquisar um item, basta clicar em um item em seu guia que diz "BLOQUEADO". A pesquisa de itens custará níveis de XP, portanto, certifique-se de estocar experiência.
