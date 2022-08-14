@@ -1,0 +1,1 @@
+A Categoria Armas contém vários itens básicos que podem ser usados como armas
