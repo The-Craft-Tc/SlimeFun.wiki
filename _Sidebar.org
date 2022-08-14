@@ -19,3 +19,4 @@
 + Utensílios Técnicos 
 + Ender Talismãs
 + LiteXpansion
++ UU-Matter-Recipes
