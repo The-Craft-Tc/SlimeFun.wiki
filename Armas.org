@@ -4,7 +4,7 @@ A Categoria Armas contém vários itens básicos que podem ser usados como armas
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Grandmas-Walking-Stick][Grandpas Walking Stick]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Sword-of-Beheading][Sword of Beheading]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Blade-of-Vampires][Blade of Vampires]]
-+ Seismic Axe
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Seismic-Axe][Seismic Axe]]
 + Soulbound Sword
 + Soulbound Bow
 + Explosive Bow
