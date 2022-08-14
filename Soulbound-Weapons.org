@@ -1,0 +1,6 @@
+Soulbound Weapons é uma subcategoria da categoria Armas .
+As três armas que podem ser soulbound são a:
+|Soulbound Sword|Espada De Diamante|
+|Soulbound Trident|Tridente|
+|Soulbound Bow|Arco|
+Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
