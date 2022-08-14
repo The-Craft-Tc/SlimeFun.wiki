@@ -5,3 +5,18 @@ O primeiro item que você precisará em sua jornada é o Guia Slimefun. Digite =
 
 ** Pesquisando
 Você notará que muitos itens do Slimefun podem ser bloqueados. Isso significa que você terá que pesquisar o item primeiro. Para pesquisar um item, basta clicar em um item em seu guia que diz "BLOQUEADO". A pesquisa de itens custará níveis de XP, portanto, certifique-se de estocar experiência.
+
+** Multiblocos
+As primeiras e mais básicas Máquinas são encontradas na Categoria "Máquinas Básicas", a maioria delas são na verdade Multiblocos. Você pode ver se é um multibloco passando o mouse sobre o Item à esquerda da receita. Multiblocks são máquinas que são construídas no mundo. A 3ª linha da receita são seus blocos inferiores, então construa acima deles de acordo com a receita.
+
+** Mesa De Criação Aprimorada
+Esta é a primeira máquina que você precisará construir. Você tem que colocar uma Crafting Table em cima de um Dispenser. A maioria das Receitas Slimefun são criadas colocando a receita no Dispenser e clicando com o botão direito do mouse na Crafting Table. Você pode ler mais sobre esta máquina aqui .
+
+** Coletando Dust
+Muitas receitas podem exigir vários lingotes/ligas. Você começa criando um Gold Pan na Enhanced Crafting Table . Clique com o botão direito do mouse em Gravel com seu Gold Pan e você obterá Sifted Ore . Em seguida, processe seu minério peneirado construindo um lavador de minério . Você obterá muitos dust (por exemplo, cobre, estanho, zinco, ...)
+
+** A Fundição 
+Agora é hora de transformar seus dust em lingotes. Comece construindo uma fundição e derreta-os em lingotes ou ligas. Você pode usar esses lingotes e ligas em uma tonelada de receitas.
+
+** Aproveite
+Agora devemos ter coberto tudo o que você precisa saber para começar a jogar com o Slimefun. Divirta-se e aproveite sua aventura!
