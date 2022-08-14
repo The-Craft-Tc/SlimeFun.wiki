@@ -1,0 +1,4 @@
+As bengalas são armas adicionadas no Slimefun.
+São Sticks com diferentes encantamentos:
+|Grandmas Walking Stick|Knockback II|
+|Grandpas Walking Stick|Knockback V|
