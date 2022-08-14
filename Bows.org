@@ -7,5 +7,5 @@ O Soulbound Bow permanece em seu inventário após a morte.
 Veja também: [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Armas Da Alma]]
 ** Explosive Bow
 Flechas disparadas pelo Arco Explosivo lançam o jogador ou a multidão que atingiram no ar.
-**Icy Bow
+** Icy Bow
 Flechas disparadas pelo Arco Gelado impedem que o jogador ou a multidão atingidos se movam por 2 segundos. Eles ficarão imunes ao congelamento por 5 segundos depois.
