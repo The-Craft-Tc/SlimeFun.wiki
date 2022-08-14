@@ -9,5 +9,5 @@ Eles são peças de armadura de diamante sem encantamento e podem ser encantadas
 ** Veja Também 
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Armas Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Tools][Ferramentas Da Alma]]
-+ Mochila De Alma
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Backpack][Mochila De Alma]]
 + Runa Da Alma
