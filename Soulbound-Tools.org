@@ -1,0 +1,13 @@
+Soulbound Tools é uma categoria de ferramenta adicionada no Slimefun.
+Eles consistem no:
+|Soulbound Pickaxe|
+|Soulbund Axe|
+|Soulbound Shovel|
+|Soulbound Hoe|
+Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
+Elas são ferramentas de diamante sem encantamento e podem ser encantadas como qualquer outra ferramenta.
+** Veja Também
++ Soulbound Weapons
++ Soulbound Armor
++ Soulbound Backpack
++ Soulbound Rune
