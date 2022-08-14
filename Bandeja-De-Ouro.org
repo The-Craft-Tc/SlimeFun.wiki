@@ -5,3 +5,10 @@ Você clica com o botão direito do mouse em um bloco de cascalho enquanto segur
 O bloco irá quebrar e soltar Flint, Clay, [Sifted Ore] ou uma Iron Nugget.
 
 Você pode ler mais sobre o minério peneirado e como usá-lo no guia [Começando] do Slimefun .
+** Chances de queda
+Cada item que você pode obter com um Gold Pan tem uma probabilidade diferente de cair, listada abaixo.
+|Item|Chance|
+|pedra|40%|
+|Minério Peneirado|35%|
+|Argila|20%|
+|Pepita de Ferro|5%|
