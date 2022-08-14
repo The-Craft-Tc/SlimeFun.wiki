@@ -6,6 +6,6 @@ A Categoria Armas contém vários itens básicos que podem ser usados como armas
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Blade-of-Vampires][Blade of Vampires]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Seismic-Axe][Seismic Axe]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Soulbound Sword]]
-+ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Weapons][Soulbound Bow]]
-+ Explosive Bow
-+ Icy Bow
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bows][Soulbound Bow]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bows][Explosive Bow]]
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bows][Icy Bow]]
