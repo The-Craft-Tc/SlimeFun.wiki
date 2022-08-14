@@ -1,7 +1,7 @@
 A categoria Ferramentas contém várias ferramentas com propriedades especiais.
 ** Lista
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bandeja-De-Ouro#como-usar-a-bandeja-de-ouro][Gold Pan]]
-+ Nether Gold Pan
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bandeja-de-ouro-do-nether][Nether Gold Pan]]
 + Grappling Hook
 + Smelter's Pickaxe
 + Lumber Axe
