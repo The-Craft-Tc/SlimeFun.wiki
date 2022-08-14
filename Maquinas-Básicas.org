@@ -1,0 +1,27 @@
+A categoria inclui máquinas iniciantes para usar do início ao fim em Slimefun
+
+** Lista
+
++ Enhanced Crafting Table
++ Grind Stone
++ Armor Forge
++ Ore Crusher
++ Compressor
++ Makeshift Smeltery
++ Smeltery
++ Pressure Chamber
++ Magic Workbench
++ Ore Washer
++ Table Saw
++ Industrial Miner
++ Advanced Industrial Miner
++ Automated Panning Machine
++ Automatic Ignition Chamber
++ Juicer
++ Composter
++ Crucible
++ Enhanced Furnace (Tier I-XI)
++ Reinforced Furnace
++ Carbonado-Edged Furnace
++ Block Placer
++ Output Chest
