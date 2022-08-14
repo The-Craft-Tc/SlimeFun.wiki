@@ -1,0 +1,12 @@
+Mochilas são itens nos quais você pode guardar outros itens.
+Estes podem ser muito úteis ao saquear ou limpar.
+
+Eles vêm em 6 camadas, cada camada fornecendo mais slots de inventário para armazenar itens.
+** Slots Das Mochilas
+|Mochila|Numero de Slots|
+|Small Bacpack|9|
+|Backpack|18|
+|Large Bacpack|27|
+|Woven Backpack|36|
+|Gilded Bacpack|45|
+|Radiant Backpack|54|
