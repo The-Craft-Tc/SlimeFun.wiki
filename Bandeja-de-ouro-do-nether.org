@@ -15,4 +15,4 @@ Cada item que você pode obter com um Nether Gold Pan tem uma probabilidade dife
 Se você preferir alimentar sua Soul Sand em uma máquina, confira a [Automated Panning Machine] .
 Se você tem eletricidade, também pode se interessar pela [Electric Gold Pan] .
 ** Veja Também 
-+ Gold Pan
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bandeja-De-Ouro][Gold Pan]]
