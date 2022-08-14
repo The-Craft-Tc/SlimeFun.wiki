@@ -4,3 +4,8 @@ As três armas que podem ser soulbound são a:
 |Soulbound Trident|Tridente|
 |Soulbound Bow|Arco|
 Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
+** Veja Também
++ Ferramentas Da Alma
++ Armadura Da Alma
++ Mochila Com Alma
++ Runa Da Alma
