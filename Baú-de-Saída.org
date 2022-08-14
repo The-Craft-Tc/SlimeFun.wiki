@@ -1,0 +1,5 @@
+Seria um simples baú Para armazenar Itens das Maquinas
+
+** Como utilizar
+
+Apenas colocar do lado de uma maquina com um ejetor
