@@ -6,3 +6,15 @@
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Items]]
 + Máquinas Básicas
 + Ferramentas
++ Recursos
++ ExtraGear
++ Comidas
++ Itens Mágicos
++ Armaduras Mágicas
++ Componentes Técnicos 
++ Itens Variados
++ Armaduras
++ Talismãs
++ Utensílios Mágicos
++ Utensílios Técnicos 
++ Ender Talismãs
