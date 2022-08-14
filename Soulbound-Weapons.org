@@ -8,4 +8,4 @@ Como o nome indica, eles permanecerão em seu inventário mesmo se você morrer.
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Tools][Ferramentas Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Armor][Armadura Da Alma]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Backpack][Mochila Com Alma]]
-+ Runa Da Alma
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Soulbound-Rune][Runa Da Alma]]
