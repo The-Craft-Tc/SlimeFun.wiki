@@ -1,3 +1,3 @@
-Um baú de saída é uma [[][máquina básica]] no Slimefun.
+Um baú de saída é uma [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Maquinas-B%C3%A1sicas][máquina básica]] no Slimefun.
 É um baú que, quando colocado adjacente à parte Dispenser de uma Máquina Básica, coleta todos os itens criados com ele.
 Também pode ser colocado ao lado do [[][Stonecutter]] em uma serra de mesa , ou o caldeirão em uma [[][máquina automática de panning]] .
