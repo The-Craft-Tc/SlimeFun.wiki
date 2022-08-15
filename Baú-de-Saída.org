@@ -1,5 +1,3 @@
-Seria um simples baú Para armazenar Itens das Maquinas
-
+Baú de saída e super útil com uma função que ajuda a manter as maquinas básicas com o inventário limpo e as vezes fazer com que crafts não sejam bloqueadas por o ejetor estar cheio.
 ** Como utilizar
-
-Apenas colocar do lado de uma maquina com um ejetor
+Apenas colocar ao lado do ejetor da máquina que os itens feitos irão pra ele ao invés de ficar no ejetor
