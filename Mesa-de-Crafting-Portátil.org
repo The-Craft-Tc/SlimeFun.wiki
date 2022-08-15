@@ -1,5 +1,5 @@
 O Portable Crafter é um Item que tem um uso único.
 ** Obtenção
-O Portable Crafter pode ser criado na Enhanced Crafting Table.
+O Portable Crafter pode ser criado na [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mesa-de-Crafting-Port%C3%A1til][Enhanced Crafting Table]].
 ** Uso
 O Portable Crafter pode ser usado enquanto segura o item clicando com o botão direito. Ao clicar com o botão direito, o item abrirá uma GUI de mesa de trabalho padrão.
