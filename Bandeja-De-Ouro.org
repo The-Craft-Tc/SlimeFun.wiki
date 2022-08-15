@@ -4,7 +4,7 @@ Esta página cobrirá apenas o Gold Pan padrão.
 Você clica com o botão direito do mouse em um bloco de cascalho enquanto segura um Gold Pan em sua mão principal.
 O bloco irá quebrar e soltar Flint, Clay, [[][Sifted Ore]] ou uma Iron Nugget.
 
-Você pode ler mais sobre o minério peneirado e como usá-lo no guia [[][Começando]] do Slimefun .
+Você pode ler mais sobre o minério peneirado e como usá-lo no guia [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Come%C3%A7ando][Começando]] do Slimefun .
 ** Chances de queda
 Cada item que você pode obter com um Gold Pan tem uma probabilidade diferente de cair, listada abaixo.
 |Item|Chance|
