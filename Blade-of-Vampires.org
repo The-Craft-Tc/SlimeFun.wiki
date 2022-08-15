@@ -1,4 +1,4 @@
-A Lâmina dos Vampiros é uma arma adicionada em Slimefun.
+A Lâmina dos Vampiros é uma [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][arma]] adicionada em Slimefun.
 É uma espada de ouro que é encantada com:
 |Fire Aspect|II|
 |Sharpness|II|
