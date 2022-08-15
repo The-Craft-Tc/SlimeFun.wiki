@@ -1,4 +1,4 @@
-A Pedra Amoladora está na categoria [[][Máquinas Básicas]] . É uma estrutura multibloco.
+A Pedra Amoladora está na categoria [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Maquinas-B%C3%A1sicas][Máquinas Básicas]] . É uma estrutura multibloco.
 
 Obtenção
 O Grind Stone é uma estrutura multibloco, é composto por um dispensador e uma cerca.
