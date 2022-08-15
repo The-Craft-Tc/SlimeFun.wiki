@@ -1,4 +1,4 @@
-O Nether Gold Pan é um item da categoria [Ferramentas] .
+O Nether Gold Pan é um item da categoria [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Come%C3%A7ando][Ferramentas]] .
 ** Como usar
 Clique com o botão direito do mouse em um bloco de Soul Sand enquanto segura uma Nether Gold Pan em sua mão principal.
 O bloco quebrará e soltará Quartz, uma Gold Nugget, uma Nether Wart, Blaze Powder, Glowstone Dust ou Ghast Tear.
