@@ -6,4 +6,6 @@ O Grind Stone é uma estrutura multibloco, é composto por um dispensador e uma 
 Uma configuração completa deve ficar assim:
 [[https://user-images.githubusercontent.com/110295794/184721037-e832b5ab-c24c-4c2a-b857-c10735e0eca6.png]]
 Você também pode colocar um [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ba%C3%BA-de-Sa%C3%ADda][Output Chest]] ao lado do dispensador para coletar seus recursos. Se não houver um Output Chest , ela será colocada no dispensador.
-
+** Como Usar
+O Grind Stone pode ser usado para moer itens/blocos em outros itens/blocos, confira o Grind Stone no Slimefun Guide no jogo para mais receitas.
+Para usar o Grind Stone, você precisa colocar seus itens no dispensador e clicar com o botão direito do mouse na cerca para converter seus itens, se uma conversão viável for possível.
