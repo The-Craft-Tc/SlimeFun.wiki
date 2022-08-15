@@ -1,6 +1,6 @@
 O Gancho é [uma ferramenta] útil que oferece grande mobilidade, permitindo que você acesse locais de difícil acesso.
 ** Obtendo
-O Gancho pode ser criado em uma Enhanced Crafting Table .
+O Gancho pode ser criado em uma [Enhanced Crafting Table] .
 ** Como utilizar
 Clicar com o botão direito do mouse com um Gancho em sua mão principal atirará uma flecha com um cabo preso a ela.
 Quando a flecha atingir um bloco ou entidade, ela o puxará rapidamente em direção a ela.
