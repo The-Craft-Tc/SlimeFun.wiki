@@ -1,10 +1,10 @@
-O Gold Pan é um item muito importante que faz parte da categoria [Ferramentas] . Existem duas variantes, o Gold Pan normal e o ]Nether Gold Pan] .
+O Gold Pan é um item muito importante que faz parte da categoria [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ferramentas][Ferramentas]] . Existem duas variantes, o Gold Pan normal e o [[][Nether Gold Pan]] .
 Esta página cobrirá apenas o Gold Pan padrão.
 ** Como usar a bandeja de ouro
 Você clica com o botão direito do mouse em um bloco de cascalho enquanto segura um Gold Pan em sua mão principal.
-O bloco irá quebrar e soltar Flint, Clay, [Sifted Ore] ou uma Iron Nugget.
+O bloco irá quebrar e soltar Flint, Clay, [[][Sifted Ore]] ou uma Iron Nugget.
 
-Você pode ler mais sobre o minério peneirado e como usá-lo no guia [Começando] do Slimefun .
+Você pode ler mais sobre o minério peneirado e como usá-lo no guia [[][Começando]] do Slimefun .
 ** Chances de queda
 Cada item que você pode obter com um Gold Pan tem uma probabilidade diferente de cair, listada abaixo.
 |Item|Chance|
@@ -13,7 +13,7 @@ Cada item que você pode obter com um Gold Pan tem uma probabilidade diferente d
 |Argila|20%|
 |Pepita de Ferro|5%|
 ** Automatizando sua bandeja de ouro
-Se você se cansar de clicar com o botão direito do mouse em cascalho, confira a [Automated Panning Machine] .
-Se você tem eletricidade, também pode se interessar pela [Electric Gold Pan] .
+Se você se cansar de clicar com o botão direito do mouse em cascalho, confira a [[][Automated Panning Machine]] .
+Se você tem eletricidade, também pode se interessar pela [[][Electric Gold Pan]] .
 ** Veja Também 
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Bandeja-de-ouro-do-nether][Nether Gold Pan]]
