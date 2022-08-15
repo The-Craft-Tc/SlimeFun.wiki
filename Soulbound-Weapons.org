@@ -1,4 +1,4 @@
-Soulbound Weapons é uma subcategoria da categoria Armas .
+Soulbound Weapons é uma subcategoria da categoria [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Armas][Armas]] .
 As três armas que podem ser soulbound são a:
 |Soulbound Sword|Espada De Diamante|
 |Soulbound Trident|Tridente|
