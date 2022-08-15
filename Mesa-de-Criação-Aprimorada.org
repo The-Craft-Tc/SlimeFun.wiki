@@ -1,2 +1,6 @@
 A Enhanced Crafting Table é uma máquina básica essencial no Slimefun.
 Ele é usado para criar muitos itens Slimefun, dos mais básicos aos mais complexos.
+** Como Construir
+A receita pode ser encontrada no seu Guia Slimefun. Para construí-lo, você precisa colocar uma Crafting Table em cima de um Dispenser.
+Uma Mesa de Criação Aprimorada completa se parece com isso:
+[[https://user-images.githubusercontent.com/110295794/184704909-8393ae15-5639-4489-b3b2-0fd6e32359de.png]]
