@@ -1,4 +1,4 @@
-Soulbound Backpack é uma variante da Woven Backpack.
+Soulbound Backpack é uma variante da [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mochilas][Woven Backpack]].
 
 Ele tem apenas 36 slots de inventário, o que é 18 a menos que a Mochila Dourada, no entanto, é mantido após a morte, e é por isso que algumas pessoas o preferem.
 ** Veja Também
