@@ -1,4 +1,4 @@
-Soulbound Tools é uma categoria de ferramenta adicionada no Slimefun.
+Soulbound Tools é uma subcategoria de [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ferramentas][ferramentas]] adicionada no Slimefun.
 Eles consistem no:
 |Soulbound Pickaxe|
 |Soulbund Axe|
