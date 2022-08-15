@@ -4,3 +4,7 @@ Ele é usado para criar muitos itens Slimefun, dos mais básicos aos mais comple
 A receita pode ser encontrada no seu Guia Slimefun. Para construí-lo, você precisa colocar uma Crafting Table em cima de um Dispenser.
 Uma Mesa de Criação Aprimorada completa se parece com isso:
 [[https://user-images.githubusercontent.com/110295794/184704909-8393ae15-5639-4489-b3b2-0fd6e32359de.png]]
+Você também pode colocar um [[][OutPut Chest]] ao lado do Dispenser para coletar seus itens criados.
+** Como usar
+Coloque seus itens no padrão correto no Dispenser e clique com o botão direito do mouse na Crafting Table.
+Se a receita estiver correta, o item criado aparecerá no Dispenser (ou no Baú de Saída ao lado dele).
