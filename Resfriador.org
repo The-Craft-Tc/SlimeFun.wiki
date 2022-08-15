@@ -1,4 +1,4 @@
-O Resfriador é um [Item] que tem um uso único.
+O Resfriador é um [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Item]] que tem um uso único.
 Ele permite que você carregue Sucos e os consuma automaticamente quando seu Jogador ficar com fome.
 ** Obtendo
 O Cooler pode ser criado na [Enhanced Crafting Table] .
