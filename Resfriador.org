@@ -1,6 +1,6 @@
 O Resfriador é um [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Items][Item]] que tem um uso único.
 Ele permite que você carregue Sucos e os consuma automaticamente quando seu Jogador ficar com fome.
 ** Obtendo
-O Cooler pode ser criado na [Enhanced Crafting Table] .
+O Cooler pode ser criado na [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mesa-de-Cria%C3%A7%C3%A3o-Aprimorada][Enhanced Crafting Table]] .
 ** Uso
 O Cooler pode ser usado enquanto segura o item clicando com o botão direito. Ao clicar com o botão direito, o item abrirá uma GUI de baú na qual o jogador pode colocar qualquer [Juice] . Se o cooler estiver no inventário do jogador e o jogador estiver com fome, o cooler automaticamente alimentará o jogador com os sucos dentro dele.
