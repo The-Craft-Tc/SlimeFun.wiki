@@ -2,7 +2,7 @@ A categoria inclui máquinas iniciantes para usar do início ao fim em Slimefun
 
 ** Lista
 
-+ Output Chest
++ [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ba%C3%BA-de-Sa%C3%ADda][Output Chest]]
 + [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Mesa-de-Cria%C3%A7%C3%A3o-Aprimorada][Enchanced Crafting Table]]
 + Grind Stone
 + Ore Crusher 
