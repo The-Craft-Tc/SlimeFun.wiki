@@ -4,5 +4,5 @@ A Pedra Amoladora está na categoria [[https://github.com/The-Craft-Tc/SlimeFun/
 O Grind Stone é uma estrutura multibloco, é composto por um dispensador e uma cerca.
 
 Uma configuração completa deve ficar assim:
-[https://user-images.githubusercontent.com/110295794/184721037-e832b5ab-c24c-4c2a-b857-c10735e0eca6.png]
+[[https://user-images.githubusercontent.com/110295794/184721037-e832b5ab-c24c-4c2a-b857-c10735e0eca6.png]]
 
