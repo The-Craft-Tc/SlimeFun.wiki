@@ -1,5 +1,5 @@
 A Lixeira Portátil é um Item que tem um uso único.
 ** Obtendo
-A Lixeira Portátil pode ser criada na Mesa de Criação Aprimorada
+A Lixeira Portátil pode ser criada na 
 ** Uso
 A lixeira portátil pode ser usada enquanto segura o item clicando com o botão direito. Ao clicar com o botão direito, o item abrirá uma GUI de baú na qual qualquer item pode ser colocado, ao fechar a GUI, todos os itens colocados na GUI serão excluídos e perdidos para sempre. Por esta razão, os jogadores devem ser cautelosos ao usar este item.
