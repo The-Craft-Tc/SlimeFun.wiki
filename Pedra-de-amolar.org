@@ -5,4 +5,5 @@ O Grind Stone é uma estrutura multibloco, é composto por um dispensador e uma 
 
 Uma configuração completa deve ficar assim:
 [[https://user-images.githubusercontent.com/110295794/184721037-e832b5ab-c24c-4c2a-b857-c10735e0eca6.png]]
+Você também pode colocar um [[ ao lado do dispensador para coletar seus recursos. Se não houver caixa de saída , ela será colocada no dispensador.
 
