@@ -5,7 +5,7 @@ O Triturador de Minério é uma estrutura multibloco, composto por um ejetor, um
 Uma configuração completa deve ficar assim:
 [[https://user-images.githubusercontent.com/110295794/186017050-59ccced6-da1c-4b7e-9fd5-8fb3c52aba90.png]]
 
-Você também pode colocar um output chest ao lado do ejetor para coletar seus recursos. Se não houver output chest , ela será colocada no ejetor.
+Você também pode colocar um [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ba%C3%BA-de-Sa%C3%ADda][output chest]] ao lado do ejetor para coletar seus recursos. Se não houver um [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Ba%C3%BA-de-Sa%C3%ADda][output chest]] , ela será colocada no ejetor.
 ** Usando
 O triturador de minério é usado principalmente para triturar minérios em seus minerais, mas também tem outros usos.
 Confira o Ore Crusher no Slimefun Guide no jogo para mais receitas.
