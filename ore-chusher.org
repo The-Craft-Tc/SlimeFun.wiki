@@ -1,4 +1,4 @@
-O Triturador de Minério está na categoria Máquinas Básicas . É uma estrutura multibloco.
+O Triturador de Minério está na categoria [[https://github.com/The-Craft-Tc/SlimeFun/wiki/Maquinas-B%C3%A1sicas][Máquinas Básicas]] . É uma estrutura multibloco.
 ** Construindo
 O Triturador de Minério é uma estrutura multibloco, composto por um ejetor, uma cerca de tijolo do nether e 2 barras de ferro.
 
